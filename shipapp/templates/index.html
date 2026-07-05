@@ -1,0 +1,664 @@
+{% comment %} {% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="{% static 'shipapp/css/index.css' %}">
+  <body>
+    <header class="header">
+      <nav>
+        <div class="nav-div1">
+          <div class="nav1">
+           <i class="bi bi-clock-fill"></i>
+           Open 24/7 for Global Logistics
+          </div>
+          <div class="nav2">
+            <i class="bi bi-envelope"></i>
+            info at mezin company
+         </div>
+        </div>
+         <div class="nav-div2">
+          <h3>LOGO</h3>
+
+         </div>
+      </nav>     
+    </header>
+    <section class="hero">
+        <div class="hero1">
+          <div class="hero1a">
+           <h3> Professional <span> fright solutions</span></h3>
+           <p>here, we deliver to your doorstep</p>
+            <div class="hero-btn">
+              <a href="#"> learn more</a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+  </body>
+</html> {% endcomment %}
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-GROUPS COMPANY</title>
+  <link rel="stylesheet" href="{% static 'shipapp/css/index.css' %}">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <i class="fa-solid fa-clock"></i>
+      <span>Open 24/7 for Global Logistics</span>
+    </div>
+    <div class="topbar-right">
+      <i class="fa-solid fa-envelope"></i>
+      <span>M.E.Ecompanies</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="{% static 'shipapp/images/logo.png' %}" alt="M.E.ECOMPANY">
+    </div>
+
+    <!-- Nav Links -->
+    <details class="nav-menu">
+      <summary>
+        <i class="fa-solid fa-bars"></i>
+      </summary>
+      <nav class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav>
+    </details>
+
+    <div class="nav-icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Industry Standard <br><span>Warehousing</span></h1>
+      <p>Comprehensive and scalable warehousing solutions for modern businesses.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn btn-primary">Learn More</a>
+        <a href="#" class="btn btn-outline">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Language Selector -->
+    <div class="lang-selector">
+      <img src="https://flagcdn.com/w20/us.png" alt="EN">
+      <span>EN</span>
+      <i class="fa-solid fa-chevron-up"></i>
+    </div>
+  </section>
+  
+  <section class="track-section">
+    <div class="track-card">
+      <h2>Track & Trace <br> Your Shipment</h2>
+      <p>Enter your tracking number to get real-time updates on your package</p>
+
+      <form class="track-form">
+        <input type="text" placeholder="Enter your tracking number" required>
+        <button type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i> Track Shipment
+        </button>
+      </form>
+    </div>
+
+    <div class="services">
+      <h3>Our Services</h3>
+      <p>Comprehensive shipping and logistics solutions tailored to your business needs</p>
+    </div>
+
+    <!-- Language Selector -->
+    <div class="lang-selector">
+      <img src="https://flagcdn.com/w20/us.png" alt="EN">
+      <span>EN</span>
+      <i class="fa-solid fa-chevron-up"></i>
+    </div>
+  </section>
+  <section class="services-section">
+    <p class="section-intro">Comprehensive shipping and logistics solutions tailored to your business needs</p>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <div class="service-card">
+        <div class="card-image">
+          <img src="{% static 'shipapp/images/air-freight.jpg' %}" alt="Air Freight">
+          <div class="icon-badge">
+            <i class="fa-solid fa-plane"></i>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Air Freight</h3>
+          <p>Moon-options, as an IATA-endorsed air forwarder, offers professional and reliable global air-freight solutions.</p>
+          <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Duplicate this card for Sea, Road, etc -->
+      <div class="service-card">
+        <div class="card-image">
+          <img src="{% static 'shipapp/images/sea-freight.jpg' %}" alt="Sea Freight">
+          <div class="icon-badge">
+            <i class="fa-solid fa-ship"></i>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Sea Freight</h3>
+          <p>Reliable ocean freight solutions with competitive rates and global coverage for all container types.</p>
+          <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Language Selector -->
+    <div class="lang-selector">
+      <img src="https://flagcdn.com/w20/us.png" alt="EN">
+      <span>EN</span>
+      <i class="fa-solid fa-chevron-up"></i>
+    </div>
+  </section>
+  <section class="services-section">
+    <div class="services-grid">
+
+      <!-- Road Transportation Card -->
+      <div class="service-card">
+        <div class="card-image">
+          <img src="{% static 'shipapp/images/road-freight.jpg' %}" alt="Road Transportation">
+          <div class="icon-badge">
+            <i class="fa-solid fa-truck"></i>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Road Transportation</h3>
+          <p>Highly experienced and dependable, Moon-options is a trusted partner in domestic road transportation.</p>
+          <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Copy this card to add Air, Sea, Warehousing etc -->
+
+    </div>
+  </section>
+ 
+  <section class="services-section">
+    <div class="services-grid">
+
+      <!-- Diplomatic Bag Card -->
+      <div class="service-card">
+        <div class="card-image">
+          <img src="{% static 'shipapp/images/diplomatic-logistics.jpg' %}" alt="Diplomatic Bag & Secure Logistics">
+          <div class="icon-badge">
+            <i class="fa-solid fa-shield"></i>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Diplomatic Bag & Secure Logistics</h3>
+          <p>Global secure mail and equipment delivery service with complete confidence and security.</p>
+          <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Add more cards here: Air, Sea, Road, Warehousing -->
+
+    </div>
+  </section>
+ 
+    <section class="services-section">
+      <div class="services-grid">
+
+        <!-- Warehousing Card -->
+        <div class="service-card">
+          <div class="card-image">
+            <img src="{% static 'shipapp/images/warehousing.jpg' %}" alt="Warehousing">
+            <div class="icon-badge">
+              <i class="fa-solid fa-warehouse"></i>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Warehousing</h3>
+            <p>Shared and dedicated warehousing solutions supported by state-of-the-art technology and warehouse services.</p>
+            <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+      
+    <section class="services-section">
+      <div class="services-grid">
+
+        <!-- Packaging & Storage Card -->
+        <div class="service-card">
+          <div class="card-image">
+            <img src="{% static 'shipapp/images/packaging-storage.jpg' %}" alt="Packaging & Storage">
+            <div class="icon-badge">
+              <i class="fa-solid fa-box"></i>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Packaging & Storage</h3>
+            <p>Professional packaging and storage solutions for raw materials, electronics, and finished goods with cargo insurance.</p>
+            <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="why-choose-us">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">
+          Trusted by thousands of customers worldwide for reliable and professional logistics solutions
+        </p>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h3>Track & Trace</h3>
+            <p>Fast and reliable way to check the real-time status of your shipment with our advanced tracking system.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fa-solid fa-shield"></i>
+            </div>
+            <h3>Secure Warehousing</h3>
+            <p>We leverage a network of operational warehousing facilities with state-of-the-art security systems.</p>
+          </div>
+
+          <!-- Add more features here -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Our dedicated support team is available around the clock to assist you with any queries.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+      <section class="why-choose-us">
+      <div class="container">
+        <div class="features-grid">
+
+          <!-- Feature 1 -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3>Express Delivery</h3>
+            <p>We service your shipments via a diverse operating infrastructure for fastest delivery times.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fa-solid fa-truck"></i>
+            </div>
+            <h3>Domestic Services</h3>
+            <p>Next business day delivery for time-sensitive parcels with comprehensive domestic coverage.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <h3>Global Coverage</h3>
+            <p>Worldwide coverage by sea and air. We offer a broad range of international freight services.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+      <section class="impact-section">
+        <div class="container">
+          <h2 class="section-title">Our Impact & Achievements</h2>
+          <p class="section-subtitle">
+            Delivering excellence across the globe with industry-leading standards
+          </p>
+
+          <div class="stats-grid">
+            <!-- Stat 1 -->
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-box"></i>
+              </div>
+              <h3 class="stat-number">101,273+</h3>
+              <p class="stat-label">Delivered Packages</p>
+            </div>
+
+            <!-- Stat 2 -->
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-route"></i>
+              </div>
+              <h3 class="stat-number">673,754+</h3>
+              <p class="stat-label">KM Per Year</p>
+            </div>
+
+            <!-- Stat 3 -->
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-face-smile"></i>
+              </div>
+              <h3 class="stat-number">16,714+</h3>
+              <p class="stat-label">Happy Clients</p>
+            </div>
+
+            <!-- Stat 4 -->
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <h3 class="stat-number">160+</h3>
+              <p class="stat-label">Countries Served</p>
+          
+      </section>
+    <section class="metrics-section">
+      <div class="container">
+        <div class="metrics-grid">
+
+          <!-- Card 1 -->
+          <div class="metric-card">
+            <div class="metric-header">
+              <div class="metric-icon">
+                <i class="fa-solid fa-truck-fast"></i>
+              </div>
+              <h3>Delivery Performance</h3>
+            </div>
+            <div class="metric-value">
+              <span class="big-number">99.8%</span>
+              <span class="small-label">On-Time Delivery</span>
+            </div>
+            <p class="metric-desc">Industry-leading on-time delivery performance across all shipping methods</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="metric-card">
+            <div class="metric-header">
+              <div class="metric-icon">
+                <i class="fa-solid fa-location-crosshairs"></i>
+              </div>
+              <h3>Tracking Precision</h3>
+            </div>
+            <div class="metric-value">
+              <span class="big-number">Real-time</span>
+              <span class="small-label">GPS Accuracy</span>
+            </div>
+            <p class="metric-desc">Advanced tracking systems with minute-by-minute updates and GPS precision</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="metric-card">
+            <div class="metric-header">
+              <div class="metric-icon">
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <h3>Client Satisfaction</h3>
+            </div>
+            <div class="metric-value">
+              <span class="big-number">4.9/5</span>
+              <span class="small-label">Average Rating</span>
+            </div>
+            <p class="metric-desc">Outstanding client satisfaction across all our logistics services</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="metric-card">
+            <div class="metric-header">
+              <div class="metric-icon">
+                <i class="fa-solid fa-briefcase"></i>
+              </div>
+              <h3>11+ Years</h3>
+            </div>
+            <div class="metric-value">
+              <span class="big-number">11+</span>
+              <span class="small-label">Industry Experience</span>
+            </div>
+            <p class="metric-desc">Over a decade of trusted logistics and shipping expertise</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="certs-section">
+      <div class="container">
+        <div class="certs-grid">
+
+          <!-- Card 1 -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="cert-text">
+              <h3>ISO 27001</h3>
+              <p>Security Certification</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div class="cert-text">
+              <h3>8+ Awards</h3>
+              <p>Industry Recognition</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">
+          Hear from our satisfied customers about their experience with our logistics solutions
+        </p>
+
+        <div class="testimonials-grid">
+
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Given my past experiences with other logistics companies, I can say without exception that the services provided by Moon-options greatly exceed industry standards."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar">MP</div>
+              <div>
+                <h4 class="client-name">Monique Pete</h4>
+                <p class="client-role">Logistics Manager, Martrax Inc.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 - Copy and edit -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Once, Moon-options has 'saved the day', delivering our urgent shipment ahead of schedule with zero issues."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar">JD</div>
+              <div>
+                <h4 class="client-name">John Doe</h4>
+                <p class="client-role">Operations Head, ShipFast Ltd.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="partners-section">
+      <div class="container">
+        
+        <!-- Testimonial Card -->
+        <div class="testimonial-wrapper">
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "I am very pleased with the service provided by Moon-options. They find good carriers and use them regularly so we get a high level of service. Their communication is outstanding."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar">CB</div>
+              <div>
+                <h4 class="client-name">Cathy Beckman</h4>
+                <p class="client-role">Logistics Team, Oxea Chemicals</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trusted Partners Heading -->
+        <div class="partners-heading">
+          <h2>Trusted Partners</h2>
+          <p>Working with industry leaders to provide the best logistics solutions</p>
+        </div>
+
+        <!-- Partner Logos Grid -->
+        <div class="partners-grid">
+          <div class="partner-logo">LOGO 1</div>
+          <div class="partner-logo">LOGO 2</div>
+          <div class="partner-logo">LOGO 3</div>
+          <div class="partner-logo">LOGO 4</div>
+          <div class="partner-logo">LOGO 5</div>
+          <div class="partner-logo">LOGO 6</div>
+        </div>
+
+      </div>
+    </section>
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">Ready to Ship with Confidence?</h2>
+      <p class="cta-subtitle">
+        Get started with our professional logistics services today. Contact us for a free quote and experience the difference.
+      </p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-primary">Get Free Quote</a>
+        <a href="#" class="btn btn-secondary">Track Shipment</a>
+      </div>
+    </div>
+  </section>
+  {% load static %}
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Column 1: Logo + About + Social -->
+      <div class="footer-col footer-about">
+        <img src="{% static 'img/logo-white.png' %}" alt="Moon-options Logo" class="footer-logo">
+        <h3>Moon-options</h3>
+        <p>
+          Providing Smart Logistics Solutions Across The World. We deliver excellence in shipping, courier services, and package tracking with our global network of trusted partners.
+        </p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Our Services</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Track Shipment</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Diplomatic Services</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact Info + Quick Track -->
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <span>Email Us</span>
+            <p>info@k-groupscompany.info</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <span>Call Us</span>
+            <p>TOLL FREE Support</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <span>Working Hours</span>
+            <p>24/7 Global Support</p>
+          </div>
+        </div>
+
+        <h4 class="quick-track-title">Quick Track</h4>
+        <form class="track-form" method="POST" action="#">
+          {% csrf_token %}
+          <input type="text" name="tracking_number" placeholder="Enter tracking number..." required>
+          <button type="submit"><i class="fa-solid fa-magnifying-glass"></i> Track</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p>Copyright © 2026 Moon-options. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+  
+</body>
+</html>
+
